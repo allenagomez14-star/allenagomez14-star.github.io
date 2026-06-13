@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — NOMAD NOIR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">NOMAD NOIR</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="journal.html">Journal</a></li>
+      <li><a href="style.html">Style</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="nav-cta">Work With Me</a></li>
+    </ul>
+    <button class="nav-hamburger" aria-label="Open menu" onclick="toggleMenu()">&#9776;</button>
+  </nav>
+  <div class="nav-mobile" id="mobileMenu">
+    <button class="nav-close" onclick="toggleMenu()">&#10005;</button>
+    <a href="index.html" onclick="toggleMenu()">Home</a>
+    <a href="journal.html" onclick="toggleMenu()">Journal</a>
+    <a href="style.html" onclick="toggleMenu()">Style</a>
+    <a href="about.html" onclick="toggleMenu()">About</a>
+    <a href="contact.html" onclick="toggleMenu()">Work With Me</a>
+  </div>
+
+  <div class="page-hero">
+    <div class="container">
+      <p class="section-eyebrow" style="justify-content:center;display:block;">The Person Behind the Passport</p>
+      <h1>About</h1>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image">
+          <div class="image-placeholder" style="height:600px;"><span>YOUR PHOTO</span></div>
+        </div>
+        <div class="about-text">
+          <p class="section-eyebrow">Hello, I'm</p>
+          <h2>The Nomad</h2>
+          <p>I've always believed that how you show up to a place matters as much as where you go. Not performatively — but with intention. With a considered outfit and a curated itinerary, you move through the world differently. You notice more. You're noticed more. Doors open.</p>
+          <p>Nomad Noir was born from that belief: that travel and personal style are inseparable, that a great coat can get you a better table, and that the best souvenir is always a story worth telling.</p>
+          <p>I've spent the past decade navigating the world's most beautiful cities — from the souks of Marrakech to the backstreets of Naples — and writing about the intersection of fashion, culture, and the extraordinary art of being somewhere new.</p>
+
+          <div class="stat-row">
+            <div class="stat">
+              <h3>47</h3>
+              <p>Countries visited</p>
+            </div>
+            <div class="stat">
+              <h3>6</h3>
+              <p>Years publishing</p>
+            </div>
+            <div class="stat">
+              <h3>120k</h3>
+              <p>Monthly readers</p>
+            </div>
+          </div>
+
+          <div class="press-logos">
+            <p class="section-eyebrow" style="margin-bottom:0;">As featured in</p>
+            <span>Condé Nast Traveller</span>
+            <span>&nbsp;·&nbsp;</span>
+            <span>Harper's Bazaar</span>
+            <span>&nbsp;·&nbsp;</span>
+            <span>Vogue Living</span>
+            <span>&nbsp;·&nbsp;</span>
+            <span>The Guardian</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Philosophy section -->
+  <section class="section" style="background:var(--off-black); color:var(--white);">
+    <div class="container narrow" style="text-align:center;">
+      <p class="section-eyebrow light">The Philosophy</p>
+      <h2 style="color:var(--white); margin-bottom:2rem;">
+        "Travel is the only thing you can spend money on<br/>
+        <em>that makes you richer.</em>"
+      </h2>
+      <p style="color:rgba(255,255,255,0.5); font-size:1.05rem;">
+        But only if you arrive beautifully, stay somewhere remarkable, eat something unforgettable, and come home with a story no algorithm could have planned for you.
+      </p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <p class="footer-logo">NOMAD NOIR</p>
+          <p class="footer-tagline">Travel in high style.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <p class="footer-col-head">Navigate</p>
+            <a href="index.html">Home</a>
+            <a href="journal.html">Journal</a>
+            <a href="style.html">Style</a>
+            <a href="about.html">About</a>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Connect</p>
+            <a href="contact.html">Work With Me</a>
+            <a href="#">Instagram</a>
+            <a href="#">Pinterest</a>
+            <a href="#">TikTok</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Nomad Noir. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>

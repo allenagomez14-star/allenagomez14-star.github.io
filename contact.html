@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Work With Me — NOMAD NOIR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">NOMAD NOIR</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="journal.html">Journal</a></li>
+      <li><a href="style.html">Style</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="nav-cta">Work With Me</a></li>
+    </ul>
+    <button class="nav-hamburger" aria-label="Open menu" onclick="toggleMenu()">&#9776;</button>
+  </nav>
+  <div class="nav-mobile" id="mobileMenu">
+    <button class="nav-close" onclick="toggleMenu()">&#10005;</button>
+    <a href="index.html" onclick="toggleMenu()">Home</a>
+    <a href="journal.html" onclick="toggleMenu()">Journal</a>
+    <a href="style.html" onclick="toggleMenu()">Style</a>
+    <a href="about.html" onclick="toggleMenu()">About</a>
+    <a href="contact.html" onclick="toggleMenu()">Work With Me</a>
+  </div>
+
+  <div class="page-hero">
+    <div class="container">
+      <p class="section-eyebrow" style="justify-content:center;display:block;">Collaborations & Press</p>
+      <h1>Work With Me</h1>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h2>Let's create something worth<br/><em>travelling for.</em></h2>
+          <p>I collaborate with luxury hotels, fashion brands, tourism boards, and lifestyle companies whose values align with considered, beautiful travel.</p>
+          <p>Whether you're looking for editorial content, social media partnership, hosted press trips, or brand ambassadorship — I'd love to hear from you.</p>
+
+          <div class="contact-detail">
+            <div class="contact-detail-item">
+              <p>Email</p>
+              <p>hello@nomadnoir.com</p>
+            </div>
+            <div class="contact-detail-item">
+              <p>Instagram</p>
+              <p>@nomadnoir</p>
+            </div>
+            <div class="contact-detail-item">
+              <p>Based In</p>
+              <p>Currently: Somewhere beautiful.</p>
+            </div>
+            <div class="contact-detail-item">
+              <p>Response Time</p>
+              <p>Within 48 hours — unless I'm on a flight.</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <form class="contact-form" onsubmit="handleContact(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">First Name</label>
+                <input type="text" id="fname" name="fname" placeholder="Jane" required />
+              </div>
+              <div class="form-group">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" name="lname" placeholder="Smith" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="jane@brand.com" required />
+            </div>
+            <div class="form-group">
+              <label for="company">Brand / Company</label>
+              <input type="text" id="company" name="company" placeholder="Your brand name" />
+            </div>
+            <div class="form-group">
+              <label for="collab">Type of Collaboration</label>
+              <select id="collab" name="collab">
+                <option value="">Select an option</option>
+                <option>Sponsored Content</option>
+                <option>Press Trip / Hosted Stay</option>
+                <option>Social Media Campaign</option>
+                <option>Brand Ambassadorship</option>
+                <option>Editorial / Photography</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Tell Me About Your Project</label>
+              <textarea id="message" name="message" placeholder="Describe your brand, the collaboration idea, timeline, and any budget details you're able to share..." required></textarea>
+            </div>
+            <div id="contactAlert" class="alert">Thank you — I'll be in touch within 48 hours.</div>
+            <button type="submit" class="btn-primary" style="align-self:flex-start;">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section" style="background:var(--cream);">
+    <div class="container">
+      <p class="section-eyebrow">What I Offer</p>
+      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap:1px; background:var(--border);">
+        <div style="background:var(--white); padding:2.5rem;">
+          <h3 style="font-size:1.1rem; margin-bottom:0.75rem;">Editorial Content</h3>
+          <p style="font-size:0.88rem;">Long-form travel essays and destination guides for your brand's own channels — written in my voice, shaped around your brief.</p>
+        </div>
+        <div style="background:var(--white); padding:2.5rem;">
+          <h3 style="font-size:1.1rem; margin-bottom:0.75rem;">Social Campaigns</h3>
+          <p style="font-size:0.88rem;">Instagram Reels, TikTok content, and curated flat-lays that feel authentic to my aesthetic and reach an engaged, style-conscious audience.</p>
+        </div>
+        <div style="background:var(--white); padding:2.5rem;">
+          <h3 style="font-size:1.1rem; margin-bottom:0.75rem;">Press & Hosted Trips</h3>
+          <p style="font-size:0.88rem;">I partner with hotels, airlines, and tourism boards for hosted experiences — producing content that positions your destination as genuinely desirable.</p>
+        </div>
+        <div style="background:var(--white); padding:2.5rem;">
+          <h3 style="font-size:1.1rem; margin-bottom:0.75rem;">Brand Partnerships</h3>
+          <p style="font-size:0.88rem;">Longer-term ambassador relationships with fashion and lifestyle brands whose values align with considered, beautiful travel.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <p class="footer-logo">NOMAD NOIR</p>
+          <p class="footer-tagline">Travel in high style.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <p class="footer-col-head">Navigate</p>
+            <a href="index.html">Home</a>
+            <a href="journal.html">Journal</a>
+            <a href="style.html">Style</a>
+            <a href="about.html">About</a>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Connect</p>
+            <a href="contact.html">Work With Me</a>
+            <a href="#">Instagram</a>
+            <a href="#">Pinterest</a>
+            <a href="#">TikTok</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Nomad Noir. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>

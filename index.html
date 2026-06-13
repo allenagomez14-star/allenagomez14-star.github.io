@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOMAD NOIR — Travel in High Style</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">NOMAD NOIR</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="journal.html">Journal</a></li>
+      <li><a href="style.html">Style</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="nav-cta">Work With Me</a></li>
+    </ul>
+    <button class="nav-hamburger" aria-label="Open menu" onclick="toggleMenu()">&#9776;</button>
+  </nav>
+  <div class="nav-mobile" id="mobileMenu">
+    <button class="nav-close" onclick="toggleMenu()">&#10005;</button>
+    <a href="index.html" onclick="toggleMenu()">Home</a>
+    <a href="journal.html" onclick="toggleMenu()">Journal</a>
+    <a href="style.html" onclick="toggleMenu()">Style</a>
+    <a href="about.html" onclick="toggleMenu()">About</a>
+    <a href="contact.html" onclick="toggleMenu()">Work With Me</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="hero-pattern"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">A fashion-forward travel journal</p>
+      <h1 class="hero-title">The world<br/><em>is your runway.</em></h1>
+      <p class="hero-sub">Luxury destinations, editorial style, and the art of arriving beautifully.</p>
+      <a href="journal.html" class="btn-primary">Explore the Journal</a>
+    </div>
+    <div class="hero-scroll">scroll</div>
+  </section>
+
+  <!-- FEATURED POST -->
+  <section class="section featured">
+    <div class="container">
+      <p class="section-eyebrow">Latest Story</p>
+      <div class="featured-grid">
+        <div class="featured-image">
+          <div class="image-placeholder large">
+            <span>MARRAKECH</span>
+          </div>
+          <div class="featured-tag">Morocco</div>
+        </div>
+        <div class="featured-text">
+          <p class="post-category">City Guide</p>
+          <h2 class="featured-title">Marrakech: Where Maximalism Meets the Medina</h2>
+          <p class="featured-excerpt">Riad gardens draped in bougainvillea, souks spilling with hand-dyed silk, and the kind of golden-hour light that makes every outfit look like couture. A week in the Red City taught me that travel is always about what you wear to it.</p>
+          <div class="featured-meta">
+            <span>June 2026</span>
+            <span class="dot">·</span>
+            <span>8 min read</span>
+          </div>
+          <a href="journal.html" class="btn-outline">Read the Story &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LATEST POSTS GRID -->
+  <section class="section posts-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Recent Dispatches</p>
+        <a href="journal.html" class="link-arrow">All posts &rarr;</a>
+      </div>
+      <div class="posts-grid">
+
+        <article class="post-card">
+          <div class="image-placeholder medium">
+            <span>PARIS</span>
+          </div>
+          <div class="post-card-body">
+            <p class="post-category">Fashion Week</p>
+            <h3>The Only Paris Itinerary You Need During Fashion Month</h3>
+            <p class="post-excerpt">From early-morning pastries at Du Pain et des Idées to late-night shows in the 8th, a perfectly curated week in the city of light.</p>
+            <a href="journal.html" class="post-link">Read more &rarr;</a>
+          </div>
+        </article>
+
+        <article class="post-card">
+          <div class="image-placeholder medium">
+            <span>KYOTO</span>
+          </div>
+          <div class="post-card-body">
+            <p class="post-category">Culture & Style</p>
+            <h3>Wabi-Sabi Dressing: What Kyoto Taught Me About Restraint</h3>
+            <p class="post-excerpt">The temples don't need embellishment. Neither does a silk slip dress worn at dusk in Gion. A meditation on beauty through subtraction.</p>
+            <a href="journal.html" class="post-link">Read more &rarr;</a>
+          </div>
+        </article>
+
+        <article class="post-card">
+          <div class="image-placeholder medium">
+            <span>NAPLES</span>
+          </div>
+          <div class="post-card-body">
+            <p class="post-category">Hidden Gem</p>
+            <h3>Naples Is the Most Stylish City in Italy and Nobody Talks About It</h3>
+            <p class="post-excerpt">Forget the tourist trail. This is a city of bespoke tailors, ancient pizzerias, and a street style that Milan can only dream of.</p>
+            <a href="journal.html" class="post-link">Read more &rarr;</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- STYLE SECTION -->
+  <section class="section style-strip">
+    <div class="container">
+      <div class="style-inner">
+        <div class="style-text">
+          <p class="section-eyebrow light">Style Diaries</p>
+          <h2>What I Wore<br/>in Santorini</h2>
+          <p>Sun-bleached linen, sculptural mules, and the effortless confidence that comes from a view of the caldera. This month's packing list is an edit, not a collection.</p>
+          <a href="style.html" class="btn-ghost">See the Edit &rarr;</a>
+        </div>
+        <div class="style-looks">
+          <div class="look-card">
+            <div class="image-placeholder look">
+              <span>LOOK 01</span>
+            </div>
+            <p>Day to Dinner</p>
+          </div>
+          <div class="look-card offset">
+            <div class="image-placeholder look">
+              <span>LOOK 02</span>
+            </div>
+            <p>Beach Club Ready</p>
+          </div>
+          <div class="look-card">
+            <div class="image-placeholder look">
+              <span>LOOK 03</span>
+            </div>
+            <p>Sunset Ceremony</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESTINATIONS MAP STRIP -->
+  <section class="section destinations">
+    <div class="container">
+      <p class="section-eyebrow">This Year's Destinations</p>
+      <div class="dest-list">
+        <div class="dest-item">
+          <span class="dest-num">01</span>
+          <span class="dest-name">Marrakech</span>
+          <span class="dest-tag">Morocco</span>
+        </div>
+        <div class="dest-item">
+          <span class="dest-num">02</span>
+          <span class="dest-name">Kyoto</span>
+          <span class="dest-tag">Japan</span>
+        </div>
+        <div class="dest-item">
+          <span class="dest-num">03</span>
+          <span class="dest-name">Santorini</span>
+          <span class="dest-tag">Greece</span>
+        </div>
+        <div class="dest-item">
+          <span class="dest-num">04</span>
+          <span class="dest-name">Naples</span>
+          <span class="dest-tag">Italy</span>
+        </div>
+        <div class="dest-item">
+          <span class="dest-num">05</span>
+          <span class="dest-name">Paris</span>
+          <span class="dest-tag">France</span>
+        </div>
+        <div class="dest-item">
+          <span class="dest-num">06</span>
+          <span class="dest-name">Oaxaca</span>
+          <span class="dest-tag">Mexico</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="section newsletter">
+    <div class="container narrow">
+      <p class="section-eyebrow">The Dispatch</p>
+      <h2>Travel notes, style edits, and places worth dressing up for — straight to your inbox.</h2>
+      <form class="newsletter-form" onsubmit="handleSubscribe(event)">
+        <input type="email" placeholder="your@email.com" required />
+        <button type="submit">Subscribe</button>
+      </form>
+      <p class="newsletter-note">No spam. Unsubscribe any time.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <p class="footer-logo">NOMAD NOIR</p>
+          <p class="footer-tagline">Travel in high style.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <p class="footer-col-head">Navigate</p>
+            <a href="index.html">Home</a>
+            <a href="journal.html">Journal</a>
+            <a href="style.html">Style</a>
+            <a href="about.html">About</a>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Connect</p>
+            <a href="contact.html">Work With Me</a>
+            <a href="#">Instagram</a>
+            <a href="#">Pinterest</a>
+            <a href="#">TikTok</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Nomad Noir. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

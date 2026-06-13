@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Journal — NOMAD NOIR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">NOMAD NOIR</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="journal.html">Journal</a></li>
+      <li><a href="style.html">Style</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="nav-cta">Work With Me</a></li>
+    </ul>
+    <button class="nav-hamburger" aria-label="Open menu" onclick="toggleMenu()">&#9776;</button>
+  </nav>
+  <div class="nav-mobile" id="mobileMenu">
+    <button class="nav-close" onclick="toggleMenu()">&#10005;</button>
+    <a href="index.html" onclick="toggleMenu()">Home</a>
+    <a href="journal.html" onclick="toggleMenu()">Journal</a>
+    <a href="style.html" onclick="toggleMenu()">Style</a>
+    <a href="about.html" onclick="toggleMenu()">About</a>
+    <a href="contact.html" onclick="toggleMenu()">Work With Me</a>
+  </div>
+
+  <div class="page-hero">
+    <div class="container">
+      <p class="section-eyebrow" style="justify-content:center;display:block;">Travel Writing</p>
+      <h1>The Journal</h1>
+      <p>Stories from the road, written for those who travel with intention.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="journal-grid">
+
+        <article class="journal-card">
+          <div class="image-placeholder medium" style="height:340px;">
+            <span>MARRAKECH</span>
+          </div>
+          <div class="journal-card-body">
+            <p class="post-category">City Guide</p>
+            <h3>Marrakech: Where Maximalism Meets the Medina</h3>
+            <div class="journal-meta">
+              <span>June 2026</span><span class="dot">·</span><span>8 min read</span>
+            </div>
+            <p>Riad gardens draped in bougainvillea, souks spilling with hand-dyed silk, and the kind of golden-hour light that makes every outfit look like couture.</p>
+            <a href="#" class="post-link">Read the story &rarr;</a>
+          </div>
+        </article>
+
+        <article class="journal-card">
+          <div class="image-placeholder medium" style="height:340px;">
+            <span>PARIS</span>
+          </div>
+          <div class="journal-card-body">
+            <p class="post-category">Fashion Week</p>
+            <h3>The Only Paris Itinerary You Need During Fashion Month</h3>
+            <div class="journal-meta">
+              <span>April 2026</span><span class="dot">·</span><span>11 min read</span>
+            </div>
+            <p>From early-morning pastries at Du Pain et des Idées to late-night shows in the 8th, a perfectly curated week in the city of light.</p>
+            <a href="#" class="post-link">Read the story &rarr;</a>
+          </div>
+        </article>
+
+        <article class="journal-card">
+          <div class="image-placeholder medium" style="height:340px;">
+            <span>KYOTO</span>
+          </div>
+          <div class="journal-card-body">
+            <p class="post-category">Culture & Style</p>
+            <h3>Wabi-Sabi Dressing: What Kyoto Taught Me About Restraint</h3>
+            <div class="journal-meta">
+              <span>March 2026</span><span class="dot">·</span><span>7 min read</span>
+            </div>
+            <p>The temples don't need embellishment. Neither does a silk slip dress worn at dusk in Gion. A meditation on beauty through subtraction.</p>
+            <a href="#" class="post-link">Read the story &rarr;</a>
+          </div>
+        </article>
+
+        <article class="journal-card">
+          <div class="image-placeholder medium" style="height:340px;">
+            <span>NAPLES</span>
+          </div>
+          <div class="journal-card-body">
+            <p class="post-category">Hidden Gem</p>
+            <h3>Naples Is the Most Stylish City in Italy and Nobody Talks About It</h3>
+            <div class="journal-meta">
+              <span>February 2026</span><span class="dot">·</span><span>9 min read</span>
+            </div>
+            <p>Forget the tourist trail. Bespoke tailors, ancient pizzerias, and a street style that Milan can only dream of.</p>
+            <a href="#" class="post-link">Read the story &rarr;</a>
+          </div>
+        </article>
+
+        <article class="journal-card">
+          <div class="image-placeholder medium" style="height:340px;">
+            <span>OAXACA</span>
+          </div>
+          <div class="journal-card-body">
+            <p class="post-category">Food & Culture</p>
+            <h3>Oaxaca's Colour Theory: Textiles, Mezcal, and the Art of Slowness</h3>
+            <div class="journal-meta">
+              <span>January 2026</span><span class="dot">·</span><span>10 min read</span>
+            </div>
+            <p>Where every market stall is a masterclass in colour-blocking and every mezcal is a reason to stay another week.</p>
+            <a href="#" class="post-link">Read the story &rarr;</a>
+          </div>
+        </article>
+
+        <article class="journal-card">
+          <div class="image-placeholder medium" style="height:340px;">
+            <span>SANTORINI</span>
+          </div>
+          <div class="journal-card-body">
+            <p class="post-category">Style Diary</p>
+            <h3>Santorini Packing List: An Edit, Not a Collection</h3>
+            <div class="journal-meta">
+              <span>December 2025</span><span class="dot">·</span><span>6 min read</span>
+            </div>
+            <p>Sun-bleached linen, sculptural mules, and the effortless confidence that comes from a view of the caldera.</p>
+            <a href="#" class="post-link">Read the story &rarr;</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <p class="footer-logo">NOMAD NOIR</p>
+          <p class="footer-tagline">Travel in high style.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <p class="footer-col-head">Navigate</p>
+            <a href="index.html">Home</a>
+            <a href="journal.html">Journal</a>
+            <a href="style.html">Style</a>
+            <a href="about.html">About</a>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Connect</p>
+            <a href="contact.html">Work With Me</a>
+            <a href="#">Instagram</a>
+            <a href="#">Pinterest</a>
+            <a href="#">TikTok</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Nomad Noir. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Style — NOMAD NOIR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">NOMAD NOIR</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="journal.html">Journal</a></li>
+      <li><a href="style.html">Style</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="nav-cta">Work With Me</a></li>
+    </ul>
+    <button class="nav-hamburger" aria-label="Open menu" onclick="toggleMenu()">&#9776;</button>
+  </nav>
+  <div class="nav-mobile" id="mobileMenu">
+    <button class="nav-close" onclick="toggleMenu()">&#10005;</button>
+    <a href="index.html" onclick="toggleMenu()">Home</a>
+    <a href="journal.html" onclick="toggleMenu()">Journal</a>
+    <a href="style.html" onclick="toggleMenu()">Style</a>
+    <a href="about.html" onclick="toggleMenu()">About</a>
+    <a href="contact.html" onclick="toggleMenu()">Work With Me</a>
+  </div>
+
+  <div class="page-hero">
+    <div class="container">
+      <p class="section-eyebrow" style="justify-content:center;display:block;">Fashion & Packing</p>
+      <h1>Style Diaries</h1>
+      <p>What I wore, where I wore it, and why it mattered.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="style-page-grid">
+
+        <div class="style-card">
+          <div class="image-placeholder look" style="height:460px;"><span>SANTORINI</span></div>
+          <div class="style-card-info">
+            <p class="post-category">Packing Edit</p>
+            <h3>Santorini in Linen</h3>
+            <p>6 pieces. 9 outfits. Zero regrets.</p>
+          </div>
+        </div>
+
+        <div class="style-card">
+          <div class="image-placeholder look" style="height:460px; margin-top: 3rem;"><span>PARIS</span></div>
+          <div class="style-card-info">
+            <p class="post-category">Fashion Week</p>
+            <h3>Show-Season Dressing</h3>
+            <p>Chic without trying, always trying.</p>
+          </div>
+        </div>
+
+        <div class="style-card">
+          <div class="image-placeholder look" style="height:460px;"><span>MARRAKECH</span></div>
+          <div class="style-card-info">
+            <p class="post-category">Colour Diary</p>
+            <h3>The Maximalist Edit</h3>
+            <p>When the city dresses you better than your wardrobe does.</p>
+          </div>
+        </div>
+
+        <div class="style-card">
+          <div class="image-placeholder look" style="height:460px;"><span>KYOTO</span></div>
+          <div class="style-card-info">
+            <p class="post-category">Minimal Luxury</p>
+            <h3>Less Is More in Japan</h3>
+            <p>Monochrome, silk, and the art of restraint.</p>
+          </div>
+        </div>
+
+        <div class="style-card">
+          <div class="image-placeholder look" style="height:460px; margin-top:3rem;"><span>NAPLES</span></div>
+          <div class="style-card-info">
+            <p class="post-category">Street Style</p>
+            <h3>Italian Tailoring, Naples Edition</h3>
+            <p>Bespoke doesn't have to mean boring.</p>
+          </div>
+        </div>
+
+        <div class="style-card">
+          <div class="image-placeholder look" style="height:460px;"><span>OAXACA</span></div>
+          <div class="style-card-info">
+            <p class="post-category">Artisan Fashion</p>
+            <h3>Woven, Dyed & Worn</h3>
+            <p>The textiles you bring home change how you dress forever.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Shopping guide strip -->
+  <section class="section" style="background:var(--cream); padding: 4rem 0;">
+    <div class="container">
+      <p class="section-eyebrow">The Essentials</p>
+      <h2 style="margin-bottom:2.5rem;">My Travel Style Pillars</h2>
+      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap:2rem;">
+        <div style="background:var(--white); padding:2rem;">
+          <p style="font-size:2rem;font-family:var(--font-serif);color:var(--gold);margin-bottom:0.5rem;">01</p>
+          <h3 style="font-size:1.1rem;margin-bottom:0.75rem;">Always Pack Silk</h3>
+          <p style="font-size:0.88rem;">Dresses up, packs flat, survives everywhere from a souk to a Michelin-starred dinner.</p>
+        </div>
+        <div style="background:var(--white); padding:2rem;">
+          <p style="font-size:2rem;font-family:var(--font-serif);color:var(--gold);margin-bottom:0.5rem;">02</p>
+          <h3 style="font-size:1.1rem;margin-bottom:0.75rem;">One Statement Shoe</h3>
+          <p style="font-size:0.88rem;">A sculptural heel or architectural flat changes the entire conversation. Take only one. Wear it everywhere.</p>
+        </div>
+        <div style="background:var(--white); padding:2rem;">
+          <p style="font-size:2rem;font-family:var(--font-serif);color:var(--gold);margin-bottom:0.5rem;">03</p>
+          <h3 style="font-size:1.1rem;margin-bottom:0.75rem;">Buy One Thing Locally</h3>
+          <p style="font-size:0.88rem;">A scarf in Morocco, a linen shirt in Naples. The best souvenir is always something you'll actually wear.</p>
+        </div>
+        <div style="background:var(--white); padding:2rem;">
+          <p style="font-size:2rem;font-family:var(--font-serif);color:var(--gold);margin-bottom:0.5rem;">04</p>
+          <h3 style="font-size:1.1rem;margin-bottom:0.75rem;">Neutral Base, Bold Accessories</h3>
+          <p style="font-size:0.88rem;">Cream linen or black crepe as a canvas. Let the jewellery and bags do the storytelling.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <p class="footer-logo">NOMAD NOIR</p>
+          <p class="footer-tagline">Travel in high style.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <p class="footer-col-head">Navigate</p>
+            <a href="index.html">Home</a>
+            <a href="journal.html">Journal</a>
+            <a href="style.html">Style</a>
+            <a href="about.html">About</a>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Connect</p>
+            <a href="contact.html">Work With Me</a>
+            <a href="#">Instagram</a>
+            <a href="#">Pinterest</a>
+            <a href="#">TikTok</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Nomad Noir. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
